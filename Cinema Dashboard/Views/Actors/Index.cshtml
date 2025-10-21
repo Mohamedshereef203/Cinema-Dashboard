@@ -1,0 +1,25 @@
+﻿@model IEnumerable<Cinema_Dashboard.Models.Actor>
+
+@{
+    ViewData["Title"] = "Actors";
+}
+
+<h2>Actors</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Full Name</th>
+            <th>Image</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var actor in Model)
+        {
+            <tr>
+                <td>@actor.FullName</td>
+                <td><img src="@actor.ImgUrl" width="100" /></td>
+            </tr>
+        }
+    </tbody>
+</table>

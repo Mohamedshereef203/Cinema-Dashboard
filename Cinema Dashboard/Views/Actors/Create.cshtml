@@ -1,0 +1,21 @@
+﻿@model Cinema_Dashboard.Models.Actor
+
+@{
+    ViewData["Title"] = "Add Actor";
+}
+
+<h2>Add New Actor</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label asp-for="FullName"></label>
+        <input asp-for="FullName" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ImgUrl">Image URL</label>
+        <input asp-for="ImgUrl" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-3">Save</button>
+</form>
